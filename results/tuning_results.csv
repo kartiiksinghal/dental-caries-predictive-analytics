@@ -1,0 +1,5 @@
+Model,CV ROC-AUC,Test ROC-AUC,Test F1,Test Recall
+Logistic Regression,0.661,0.68,0.424,0.561
+Decision Tree,0.647,0.646,0.375,0.467
+Random Forest,0.667,0.666,0.378,0.505
+Gradient Boosting,0.669,0.66,0.407,0.542

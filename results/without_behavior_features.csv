@@ -1,0 +1,5 @@
+Model,ROC-AUC with all 7 features,ROC-AUC without visit/self-rating
+Logistic Regression,0.682,0.599
+Decision Tree,0.629,0.507
+Random Forest,0.667,0.595
+Gradient Boosting,0.665,0.598
